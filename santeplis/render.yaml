@@ -1,0 +1,19 @@
+# Render Blueprint — lets Render read this one file and set up the whole web service
+# automatically (build command, start command, and a secure session secret) instead of you
+# having to type those settings into the dashboard by hand. See the "Publishing this demo
+# online" section of README.md for the exact click-by-click steps that use this file.
+services:
+  - type: web
+    name: santeplis
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Render generates a long random value for this automatically — nothing to fill in.
+      # It's used to cryptographically sign login sessions (see lib/auth.ts).
+      - key: SESSION_SECRET
+        generateValue: true

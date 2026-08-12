@@ -1,0 +1,4176 @@
+{
+  "users": [
+    {
+      "id": "nurse-marjorie",
+      "email": "marjorie@santeplis.ht",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "NURSE",
+      "name": "Marjorie Pierre, RN",
+      "locale": "fr",
+      "phone": "+509-3456-7890",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "nurse-roseline",
+      "email": "roseline@santeplis.ht",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "NURSE",
+      "name": "Rose-Line Alexandre, RN",
+      "locale": "fr",
+      "phone": "+509-3478-2211",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "advisor-nadine",
+      "email": "nadine@santeplis.ht",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "OWNER",
+      "name": "Nadine Bellevue",
+      "locale": "fr",
+      "phone": "+509-3822-1190",
+      "createdAt": "2025-12-26T14:31:23.799Z"
+    },
+    {
+      "id": "fam-eugene",
+      "email": "eugene.remy@example.com",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "FAMILY",
+      "name": "Eugene Remy",
+      "locale": "en",
+      "phone": "+1-305-555-0142",
+      "createdAt": "2026-01-15T14:31:23.799Z"
+    },
+    {
+      "id": "fam-nadege",
+      "email": "nadege.joseph@example.fr",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "FAMILY",
+      "name": "Nadège Joseph",
+      "locale": "fr",
+      "phone": "+33-6-12-34-56-78",
+      "createdAt": "2026-02-24T14:31:23.799Z"
+    },
+    {
+      "id": "fam-carlos",
+      "email": "carlos.duval@example.cl",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "FAMILY",
+      "name": "Carlos Duval",
+      "locale": "es",
+      "phone": "+56-9-8765-4321",
+      "createdAt": "2026-04-25T13:31:23.799Z"
+    },
+    {
+      "id": "fam-marise",
+      "email": "marise.remy@example.ca",
+      "passwordHash": "$2a$08$7EkgRe5RpmcyB3RSSzaI0eaXDWbMJGkgp0tg/NQeyOERZN0Vx2dj.",
+      "role": "FAMILY",
+      "name": "Marise Remy",
+      "locale": "fr",
+      "phone": "+1-514-555-0198",
+      "createdAt": "2026-02-04T14:31:23.799Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat-antoine",
+      "fullName": "Antoine Remy",
+      "dob": "1943-02-11",
+      "address": "Rue Saint-Louis 12",
+      "town": "Jacmel",
+      "conditions": "Hypertension, diabète de type 2",
+      "carePlan": {
+        "trackBP": true,
+        "trackGlucose": true,
+        "trackWound": false,
+        "trackWeight": true,
+        "bpSystolicMax": 150,
+        "bpDiastolicMax": 95,
+        "glucoseMax": 180,
+        "glucoseMin": 70
+      },
+      "emergencyContact": "Clinique Saint-Michel",
+      "emergencyPhone": "+509-2812-3344",
+      "cin": "07-12-01-1943-02-00456",
+      "monthlyFee": 50,
+      "currency": "USD",
+      "createdAt": "2026-01-15T14:31:23.799Z",
+      "active": true,
+      "nurseId": "nurse-marjorie",
+      "assignedByAdvisorId": "advisor-nadine",
+      "assignedAt": "2026-01-15T14:31:23.799Z",
+      "servicePlan": "GOLD",
+      "planAssignedByAdvisorId": "advisor-nadine",
+      "planAssignedAt": "2026-01-15T14:31:23.799Z"
+    },
+    {
+      "id": "pat-marielle",
+      "fullName": "Marielle Joseph",
+      "dob": "1938-07-22",
+      "address": "Impasse Fleuri 4",
+      "town": "Jacmel",
+      "conditions": "Soins de plaie post-opératoire, arthrose",
+      "carePlan": {
+        "trackBP": true,
+        "trackGlucose": false,
+        "trackWound": true,
+        "trackWeight": false,
+        "bpSystolicMax": 145,
+        "bpDiastolicMax": 90,
+        "glucoseMax": 999,
+        "glucoseMin": 0
+      },
+      "emergencyContact": "Hôpital Saint-Michel de Jacmel",
+      "emergencyPhone": "+509-2812-1122",
+      "cin": "07-12-01-1938-07-00892",
+      "monthlyFee": 100,
+      "currency": "USD",
+      "createdAt": "2026-02-24T14:31:23.799Z",
+      "active": true,
+      "nurseId": "nurse-marjorie",
+      "assignedByAdvisorId": "advisor-nadine",
+      "assignedAt": "2026-02-24T14:31:23.799Z",
+      "servicePlan": "PLATINUM",
+      "planAssignedByAdvisorId": "advisor-nadine",
+      "planAssignedAt": "2026-02-24T14:31:23.799Z"
+    },
+    {
+      "id": "pat-lucien",
+      "fullName": "Lucien Duval",
+      "dob": "1946-11-03",
+      "address": "Route de Cyvadier 8",
+      "town": "Jacmel",
+      "conditions": "Insuffisance cardiaque congestive",
+      "carePlan": {
+        "trackBP": true,
+        "trackGlucose": false,
+        "trackWound": false,
+        "trackWeight": true,
+        "bpSystolicMax": 140,
+        "bpDiastolicMax": 90,
+        "glucoseMax": 999,
+        "glucoseMin": 0
+      },
+      "emergencyContact": "Centre de Santé de Cyvadier",
+      "emergencyPhone": "+509-2812-9988",
+      "cin": "07-12-01-1946-11-00213",
+      "monthlyFee": 50,
+      "currency": "USD",
+      "createdAt": "2026-04-25T13:31:23.799Z",
+      "active": true,
+      "nurseId": "nurse-roseline",
+      "assignedByAdvisorId": "advisor-nadine",
+      "assignedAt": "2026-04-25T13:31:23.799Z",
+      "servicePlan": "GOLD",
+      "planAssignedByAdvisorId": "advisor-nadine",
+      "planAssignedAt": "2026-04-25T13:31:23.799Z"
+    }
+  ],
+  "familyLinks": [
+    {
+      "id": "473eab22-dad4-4d50-bbd5-b9b80153e143",
+      "userId": "fam-eugene",
+      "patientId": "pat-antoine",
+      "relationship": "Fils",
+      "canPay": true,
+      "country": "USA"
+    },
+    {
+      "id": "f4101c7b-3b68-4b7a-a6ba-b6477c126ad0",
+      "userId": "fam-marise",
+      "patientId": "pat-antoine",
+      "relationship": "Fille",
+      "canPay": true,
+      "country": "Canada"
+    },
+    {
+      "id": "5f1a2a0c-4392-4949-a4d6-9dc37329636f",
+      "userId": "fam-nadege",
+      "patientId": "pat-marielle",
+      "relationship": "Fille",
+      "canPay": true,
+      "country": "France"
+    },
+    {
+      "id": "5fca456e-28aa-41a7-9364-a26dce123e71",
+      "userId": "fam-carlos",
+      "patientId": "pat-lucien",
+      "relationship": "Fils",
+      "canPay": true,
+      "country": "Chile"
+    }
+  ],
+  "visits": [
+    {
+      "id": "2f66889f-8313-4c96-bad2-cadc38023bf5",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-22T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-22T13:31:23.800Z",
+      "checkOutAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "702bcc55-efef-479e-aa54-5dc202363be9",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-19T13:31:23.800Z",
+      "status": "MISSED",
+      "createdAt": "2026-06-19T13:31:23.800Z"
+    },
+    {
+      "id": "cabd53fb-1822-4859-ad50-d4e47db7f928",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-29T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-29T13:31:23.800Z",
+      "checkOutAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "4edada28-e2e4-4c10-82bc-846c0c43b101",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-26T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-26T13:31:23.800Z",
+      "checkOutAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "d93fc7e2-fdbb-48f7-834d-f5ad0ecd64ae",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-06T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-06T13:31:23.800Z",
+      "checkOutAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "9713d1ec-96ec-43b4-a954-c5d04874ae1f",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-03T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-03T13:31:23.800Z",
+      "checkOutAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "7348f396-e4d8-43a4-9880-f9eb52eca574",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-13T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-13T13:31:23.800Z",
+      "checkOutAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "46d82ea8-bcdf-4b00-9277-970ebaf7e058",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-10T13:31:23.800Z",
+      "status": "MISSED",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    },
+    {
+      "id": "f6210b54-8a4a-40e1-bc71-c3892b9bf22e",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-20T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-20T13:31:23.800Z",
+      "checkOutAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "b38ad798-010f-4bcf-afaf-b30ea1e6d052",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-17T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-17T13:31:23.800Z",
+      "checkOutAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    },
+    {
+      "id": "1ea4fe07-fefc-4ec4-8c69-58b051e1e9e6",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-27T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-27T13:31:23.800Z"
+    },
+    {
+      "id": "c47a39e4-06fa-4b0e-b5e3-cd7d5462fb14",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-24T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-24T13:31:23.800Z"
+    },
+    {
+      "id": "68e16b39-15cf-4eaa-a181-1f4620f8a74d",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-22T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-22T13:31:23.800Z",
+      "checkOutAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "7c6375e8-b615-4d9d-9cfa-57c0e6f830ee",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-19T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-19T13:31:23.800Z",
+      "checkOutAt": "2026-06-19T14:06:23.800Z",
+      "createdAt": "2026-06-19T13:31:23.800Z"
+    },
+    {
+      "id": "0f8dd107-8a14-461a-b622-5338523fa776",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-29T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-29T13:31:23.800Z",
+      "checkOutAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "bb8b77f1-1bc6-4a30-8991-4d31dba6bac8",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-06-26T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-26T13:31:23.800Z",
+      "checkOutAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "e6369d2c-b832-4a82-b3e8-f1fbced79fad",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-06T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-06T13:31:23.800Z",
+      "checkOutAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "a56758bb-d2ef-45c4-bed9-1cc7a775b77b",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-03T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-03T13:31:23.800Z",
+      "checkOutAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "b5fd26b9-af5b-45b2-93fd-0f5509c9da7c",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-13T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-13T13:31:23.800Z",
+      "checkOutAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "4bab4359-7445-4068-963d-1a9061d48a29",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-10T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-10T13:31:23.800Z",
+      "checkOutAt": "2026-07-10T14:06:23.800Z",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    },
+    {
+      "id": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-20T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-20T13:31:23.800Z",
+      "checkOutAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "0e67a309-0b90-45a6-8ccf-155998cd139c",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-17T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-17T13:31:23.800Z",
+      "checkOutAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    },
+    {
+      "id": "cfe20446-bb9f-4558-8125-17fccbbacf05",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-27T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-27T13:31:23.800Z"
+    },
+    {
+      "id": "b9dc478f-484b-4887-88a0-eda674bcc44c",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "scheduledAt": "2026-07-24T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-24T13:31:23.800Z"
+    },
+    {
+      "id": "1beb6fb7-5a6e-4c53-a639-0f8d6272aff2",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-06-22T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-22T13:31:23.800Z",
+      "checkOutAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "8f423b4b-74ea-477c-9271-44872c044eed",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-06-19T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-19T13:31:23.800Z",
+      "checkOutAt": "2026-06-19T14:06:23.800Z",
+      "createdAt": "2026-06-19T13:31:23.800Z"
+    },
+    {
+      "id": "f186db77-14d3-454a-8f43-6f7c5a552d35",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-06-29T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-29T13:31:23.800Z",
+      "checkOutAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "963df544-dd20-4152-a759-ec0fac9254e3",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-06-26T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-06-26T13:31:23.800Z",
+      "checkOutAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "33fef95c-20d8-430d-9c69-7aaf4807f8eb",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-06T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-06T13:31:23.800Z",
+      "checkOutAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "b76c156a-0b16-4769-9fdf-bf533073ec46",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-03T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-03T13:31:23.800Z",
+      "checkOutAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "0b43c828-06e2-46f9-8bd0-f9d0fb2d0d68",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-13T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-13T13:31:23.800Z",
+      "checkOutAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "12f43751-3b05-4781-9c0f-104fb54e8934",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-10T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-10T13:31:23.800Z",
+      "checkOutAt": "2026-07-10T14:06:23.800Z",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    },
+    {
+      "id": "97042468-da0c-4cd9-ab7a-b402f7ae8727",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-20T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-20T13:31:23.800Z",
+      "checkOutAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "6e463903-8d1b-4ac5-91c7-0edca579ba83",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-17T13:31:23.800Z",
+      "status": "COMPLETED",
+      "checkInAt": "2026-07-17T13:31:23.800Z",
+      "checkOutAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    },
+    {
+      "id": "52e41328-3a54-460f-8ab1-49e6025d6454",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-27T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-27T13:31:23.800Z"
+    },
+    {
+      "id": "8779f93c-5392-4ca3-bb42-2bc75074d954",
+      "patientId": "pat-lucien",
+      "nurseId": "nurse-roseline",
+      "scheduledAt": "2026-07-24T13:31:23.800Z",
+      "status": "SCHEDULED",
+      "createdAt": "2026-07-24T13:31:23.800Z"
+    }
+  ],
+  "visitNotes": [
+    {
+      "id": "9f2f449b-04e5-4d4e-bdcb-802699b1ebc6",
+      "visitId": "2f66889f-8313-4c96-bad2-cadc38023bf5",
+      "bpSystolic": 145,
+      "bpDiastolic": 89,
+      "glucose": 113,
+      "temperature": 37,
+      "weight": 69,
+      "pulse": 73,
+      "respiratoryRate": 18,
+      "spo2": 97,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "e84f2744-94ce-474e-b3fd-6cde4acedb34",
+      "visitId": "cabd53fb-1822-4859-ad50-d4e47db7f928",
+      "bpSystolic": 136,
+      "bpDiastolic": 85,
+      "glucose": 140,
+      "temperature": 37,
+      "weight": 69,
+      "pulse": 72,
+      "respiratoryRate": 19,
+      "spo2": 98,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 0,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "3bbb9c28-2248-481e-8dfc-1fa81408e51b",
+      "visitId": "4edada28-e2e4-4c10-82bc-846c0c43b101",
+      "bpSystolic": 144,
+      "bpDiastolic": 81,
+      "glucose": 119,
+      "temperature": 36.7,
+      "weight": 68,
+      "pulse": 79,
+      "respiratoryRate": 19,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": false
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": false,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": false,
+      "followUpHomeSafety": false,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "c117d99b-a696-44b8-86cb-975613ee5281",
+      "visitId": "d93fc7e2-fdbb-48f7-834d-f5ad0ecd64ae",
+      "bpSystolic": 135,
+      "bpDiastolic": 85,
+      "glucose": 139,
+      "temperature": 36.9,
+      "weight": 69,
+      "pulse": 75,
+      "respiratoryRate": 19,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": false,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "f64470d8-0919-4a24-b42b-a3f13f00a728",
+      "visitId": "9713d1ec-96ec-43b4-a954-c5d04874ae1f",
+      "bpSystolic": 146,
+      "bpDiastolic": 83,
+      "glucose": 156,
+      "temperature": 37.4,
+      "weight": 68,
+      "pulse": 80,
+      "respiratoryRate": 17,
+      "spo2": 95,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "25dc6aa1-bd94-4d0d-a1e7-4af738c0f85d",
+      "visitId": "7348f396-e4d8-43a4-9880-f9eb52eca574",
+      "bpSystolic": 147,
+      "bpDiastolic": 80,
+      "glucose": 113,
+      "temperature": 37.2,
+      "weight": 70,
+      "pulse": 73,
+      "respiratoryRate": 18,
+      "spo2": 97,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": false,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": false,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "e37814fc-cfb5-47f3-99a4-0005fe25b372",
+      "visitId": "f6210b54-8a4a-40e1-bc71-c3892b9bf22e",
+      "bpSystolic": 186,
+      "bpDiastolic": 112,
+      "glucose": 115,
+      "temperature": 36.5,
+      "weight": 69,
+      "pulse": 78,
+      "respiratoryRate": 17,
+      "spo2": 98,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": true
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": true,
+      "referralDetail": "Voye pasyan an Clinique Saint-Michel menm jou a pou yo evalye yon ijans tansyon.",
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an di li gen maltèt ak tèt vire. Nou anrejistre yon tansyon wo, nou swiv pwotokòl ijans lan.",
+      "abnormalFlag": true,
+      "abnormalDetail": "Tansyon 186/112 depase sèy plan swen an (150/95). Enfimyè a kontakte fanmi an epi voye pasyan an Clinique Saint-Michel menm jou a.",
+      "recordedAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "36ea8590-6683-454f-8f32-cfdc4a1d56b1",
+      "visitId": "b38ad798-010f-4bcf-afaf-b30ea1e6d052",
+      "bpSystolic": 130,
+      "bpDiastolic": 83,
+      "glucose": 119,
+      "temperature": 37.3,
+      "weight": 69,
+      "pulse": 77,
+      "respiratoryRate": 19,
+      "spo2": 97,
+      "medicationsGiven": [
+        {
+          "name": "Metformine",
+          "dosage": "500 mg",
+          "given": false
+        },
+        {
+          "name": "Lisinopril",
+          "dosage": "10 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": false,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pasyan an stab, li leve, li kolabore byen. Nou repase rejim manje a ak medikaman yo.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    },
+    {
+      "id": "349c685b-41be-40d7-8e32-1de48bb742cd",
+      "visitId": "68e16b39-15cf-4eaa-a181-1f4620f8a74d",
+      "bpSystolic": 135,
+      "bpDiastolic": 83,
+      "temperature": 36.7,
+      "pulse": 78,
+      "respiratoryRate": 16,
+      "spo2": 97,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": false,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "3b925293-3de3-46b2-b66e-ea1d73f083d5",
+      "visitId": "7c6375e8-b615-4d9d-9cfa-57c0e6f830ee",
+      "bpSystolic": 142,
+      "bpDiastolic": 87,
+      "temperature": 36.7,
+      "pulse": 80,
+      "respiratoryRate": 18,
+      "spo2": 98,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": false,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-19T14:06:23.800Z",
+      "createdAt": "2026-06-19T13:31:23.800Z"
+    },
+    {
+      "id": "a2573bf4-b83e-44b9-bbc8-058d9279cff3",
+      "visitId": "0f8dd107-8a14-461a-b622-5338523fa776",
+      "bpSystolic": 135,
+      "bpDiastolic": 84,
+      "temperature": 37,
+      "pulse": 74,
+      "respiratoryRate": 18,
+      "spo2": 98,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": false,
+      "followUpHomeSafety": false,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "48461dfe-c264-46cd-91c7-16c8d35949db",
+      "visitId": "bb8b77f1-1bc6-4a30-8991-4d31dba6bac8",
+      "bpSystolic": 133,
+      "bpDiastolic": 89,
+      "temperature": 36.8,
+      "pulse": 76,
+      "respiratoryRate": 16,
+      "spo2": 98,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 0,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "ca705407-9f6e-461e-b667-a6a3c87ee57d",
+      "visitId": "e6369d2c-b832-4a82-b3e8-f1fbced79fad",
+      "bpSystolic": 140,
+      "bpDiastolic": 81,
+      "temperature": 36.6,
+      "pulse": 77,
+      "respiratoryRate": 18,
+      "spo2": 98,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "a41ec6bc-695a-44c8-a66a-ff4fb6f5a64b",
+      "visitId": "a56758bb-d2ef-45c4-bed9-1cc7a775b77b",
+      "bpSystolic": 142,
+      "bpDiastolic": 87,
+      "temperature": 36.7,
+      "pulse": 77,
+      "respiratoryRate": 16,
+      "spo2": 98,
+      "woundAssessment": "Zòn kote yo te opere a wouj, gen ekoulman modere, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "b857d2b9-f801-4b68-9f57-591fc51e74c7",
+      "visitId": "b5fd26b9-af5b-45b2-93fd-0f5509c9da7c",
+      "bpSystolic": 145,
+      "bpDiastolic": 87,
+      "temperature": 36.8,
+      "pulse": 72,
+      "respiratoryRate": 19,
+      "spo2": 98,
+      "woundAssessment": "Rebò blesi a ap fèmen byen, ti kras ekoulman, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "f4024065-b1c6-4875-aafa-3e6fac417aeb",
+      "visitId": "4bab4359-7445-4068-963d-1a9061d48a29",
+      "bpSystolic": 134,
+      "bpDiastolic": 82,
+      "temperature": 36.7,
+      "pulse": 79,
+      "respiratoryRate": 17,
+      "spo2": 98,
+      "woundAssessment": "Rebò blesi a ap fèmen byen, ti kras ekoulman, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": false,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-10T14:06:23.800Z",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    },
+    {
+      "id": "af208c14-a0b7-455b-934d-611ec1f42ce4",
+      "visitId": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "bpSystolic": 136,
+      "bpDiastolic": 84,
+      "temperature": 37.1,
+      "pulse": 72,
+      "respiratoryRate": 18,
+      "spo2": 97,
+      "woundAssessment": "Rebò blesi a ap fèmen byen, ti kras ekoulman, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": false,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "9042fb08-1ee5-4e55-b5ec-b4917bf2664a",
+      "visitId": "0e67a309-0b90-45a6-8ccf-155998cd139c",
+      "bpSystolic": 134,
+      "bpDiastolic": 81,
+      "temperature": 36.9,
+      "pulse": 78,
+      "respiratoryRate": 17,
+      "spo2": 97,
+      "woundAssessment": "Rebò blesi a ap fèmen byen, ti kras ekoulman, nou chanje pansman an.",
+      "medicationsGiven": [
+        {
+          "name": "Amoxicilline",
+          "dosage": "500 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Nou fè swen pansman an dapre pwotokòl la. Pasyan an sipòte chanjman pansman yo byen.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    },
+    {
+      "id": "613c73b6-c9fb-4c15-8717-b287e24f7ac9",
+      "visitId": "1beb6fb7-5a6e-4c53-a639-0f8d6272aff2",
+      "bpSystolic": 140,
+      "bpDiastolic": 79,
+      "temperature": 36.8,
+      "weight": 74,
+      "pulse": 69,
+      "respiratoryRate": 18,
+      "spo2": 95,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": false,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-22T14:06:23.800Z",
+      "createdAt": "2026-06-22T13:31:23.800Z"
+    },
+    {
+      "id": "e578e42e-3a5c-4c56-81f0-c63d2e263e9a",
+      "visitId": "8f423b4b-74ea-477c-9271-44872c044eed",
+      "bpSystolic": 131,
+      "bpDiastolic": 83,
+      "temperature": 36.7,
+      "weight": 75,
+      "pulse": 73,
+      "respiratoryRate": 18,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": false,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-19T14:06:23.800Z",
+      "createdAt": "2026-06-19T13:31:23.800Z"
+    },
+    {
+      "id": "74615312-2182-41cd-8d8f-a4144a31d551",
+      "visitId": "f186db77-14d3-454a-8f43-6f7c5a552d35",
+      "bpSystolic": 129,
+      "bpDiastolic": 79,
+      "temperature": 36.8,
+      "weight": 74,
+      "pulse": 69,
+      "respiratoryRate": 19,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": false,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-29T14:06:23.800Z",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "a82e921a-1fc1-4261-aabb-d8cf31f196ae",
+      "visitId": "963df544-dd20-4152-a759-ec0fac9254e3",
+      "bpSystolic": 124,
+      "bpDiastolic": 81,
+      "temperature": 36.7,
+      "weight": 76,
+      "pulse": 72,
+      "respiratoryRate": 17,
+      "spo2": 98,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": false,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-06-26T14:06:23.800Z",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "b7977475-dcf7-49b4-991f-7af17877cf24",
+      "visitId": "33fef95c-20d8-430d-9c69-7aaf4807f8eb",
+      "bpSystolic": 137,
+      "bpDiastolic": 77,
+      "temperature": 36.9,
+      "weight": 75,
+      "pulse": 73,
+      "respiratoryRate": 19,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 3,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-06T14:06:23.800Z",
+      "createdAt": "2026-07-06T13:31:23.800Z"
+    },
+    {
+      "id": "aaf2f014-823f-4836-86e3-032bbec2ebd1",
+      "visitId": "b76c156a-0b16-4769-9fdf-bf533073ec46",
+      "bpSystolic": 125,
+      "bpDiastolic": 86,
+      "temperature": 36.7,
+      "weight": 75,
+      "pulse": 71,
+      "respiratoryRate": 20,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 0,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-03T14:06:23.800Z",
+      "createdAt": "2026-07-03T13:31:23.800Z"
+    },
+    {
+      "id": "9a78a877-2fd1-44e4-bf44-142ffe45eb3a",
+      "visitId": "0b43c828-06e2-46f9-8bd0-f9d0fb2d0d68",
+      "bpSystolic": 132,
+      "bpDiastolic": 78,
+      "temperature": 36.9,
+      "weight": 75,
+      "pulse": 75,
+      "respiratoryRate": 17,
+      "spo2": 96,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": false,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 0,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-13T14:06:23.800Z",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "4f2d8103-f89b-4494-9e38-77d26ad66937",
+      "visitId": "12f43751-3b05-4781-9c0f-104fb54e8934",
+      "bpSystolic": 134,
+      "bpDiastolic": 81,
+      "temperature": 36.5,
+      "weight": 74,
+      "pulse": 74,
+      "respiratoryRate": 16,
+      "spo2": 97,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": false,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": false,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-10T14:06:23.800Z",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    },
+    {
+      "id": "a32ccb57-95a2-40fd-8d66-95702de04175",
+      "visitId": "97042468-da0c-4cd9-ab7a-b402f7ae8727",
+      "bpSystolic": 122,
+      "bpDiastolic": 85,
+      "temperature": 36.5,
+      "weight": 75,
+      "pulse": 74,
+      "respiratoryRate": 19,
+      "spo2": 95,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": false,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": true,
+      "followUpCaregiverEducation": true,
+      "followUpNextVisitConfirmed": true,
+      "referralNeeded": false,
+      "painScale": 1,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-20T14:06:23.800Z",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "7ce21dda-6939-4f3d-8fe9-0e5d325e7f09",
+      "visitId": "6e463903-8d1b-4ac5-91c7-0edca579ba83",
+      "bpSystolic": 124,
+      "bpDiastolic": 82,
+      "temperature": 36.5,
+      "weight": 74,
+      "pulse": 72,
+      "respiratoryRate": 19,
+      "spo2": 94,
+      "medicationsGiven": [
+        {
+          "name": "Furosémide",
+          "dosage": "20 mg",
+          "given": true
+        }
+      ],
+      "medReviewed": true,
+      "medSideEffects": true,
+      "medSupplySufficient": true,
+      "followUpFallRisk": true,
+      "followUpNutritionHydration": true,
+      "followUpHygieneWaterSafety": true,
+      "followUpTBScreen": true,
+      "followUpHomeSafety": false,
+      "followUpCaregiverEducation": false,
+      "followUpNextVisitConfirmed": false,
+      "referralNeeded": false,
+      "painScale": 2,
+      "mobilityNotes": "Li mache pou kont li ak yon baton, pa gen okenn tonbe ki rapòte.",
+      "moodNotes": "Li leve, li konnen kote li ye, li nan bon fòm moral.",
+      "narrative": "Pa gen siy anflamasyon ki gen rapò ak likid, ni difikilte pou respire. Batman kè a regilye.",
+      "abnormalFlag": false,
+      "recordedAt": "2026-07-17T14:06:23.800Z",
+      "createdAt": "2026-07-17T13:31:23.800Z"
+    }
+  ],
+  "photos": [
+    {
+      "id": "2f8e949d-4479-434e-9e96-c4cf0e2ebb1c",
+      "visitId": "0f8dd107-8a14-461a-b622-5338523fa776",
+      "patientId": "pat-marielle",
+      "url": "/uploads/placeholder-wound.svg",
+      "caption": "Évolution de la plaie — semaine 1",
+      "createdAt": "2026-06-29T13:31:23.800Z"
+    },
+    {
+      "id": "6898feb5-c6ea-4856-8e37-2a5a57a2be90",
+      "visitId": "bb8b77f1-1bc6-4a30-8991-4d31dba6bac8",
+      "patientId": "pat-marielle",
+      "url": "/uploads/placeholder-wound.svg",
+      "caption": "Évolution de la plaie — semaine 1",
+      "createdAt": "2026-06-26T13:31:23.800Z"
+    },
+    {
+      "id": "6ec3b0b1-1f58-4a36-a988-1a86cff05ab7",
+      "visitId": "b5fd26b9-af5b-45b2-93fd-0f5509c9da7c",
+      "patientId": "pat-marielle",
+      "url": "/uploads/placeholder-wound.svg",
+      "caption": "Évolution de la plaie — semaine 3",
+      "createdAt": "2026-07-13T13:31:23.800Z"
+    },
+    {
+      "id": "568c9308-b44d-44e5-be35-0f0ea49a2e46",
+      "visitId": "4bab4359-7445-4068-963d-1a9061d48a29",
+      "patientId": "pat-marielle",
+      "url": "/uploads/placeholder-wound.svg",
+      "caption": "Évolution de la plaie — semaine 3",
+      "createdAt": "2026-07-10T13:31:23.800Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "4f8592bb-3af5-4ded-bc8a-ca57535e6891",
+      "patientId": "pat-antoine",
+      "periodStart": "2026-06-26T13:31:23.801Z",
+      "periodEnd": "2026-07-03T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "e47dee26-61b7-4f9d-9ac9-3923cd3d39dd",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-03T13:31:23.801Z",
+      "createdAt": "2026-07-03T13:31:23.801Z"
+    },
+    {
+      "id": "af924497-2ef0-4248-a0e5-9b7f334771aa",
+      "patientId": "pat-antoine",
+      "periodStart": "2026-07-10T13:31:23.801Z",
+      "periodEnd": "2026-07-17T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "e06920f1-4f6d-4c77-92ae-47074d8e5dc3",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-17T13:31:23.801Z",
+      "createdAt": "2026-07-17T13:31:23.801Z"
+    },
+    {
+      "id": "1e44d4ff-8ad9-48cd-a659-93c690196d5d",
+      "patientId": "pat-marielle",
+      "periodStart": "2026-06-26T13:31:23.801Z",
+      "periodEnd": "2026-07-03T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "2dc847ff-9c9d-4f3f-87ae-e78b924c1bea",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-03T13:31:23.801Z",
+      "createdAt": "2026-07-03T13:31:23.801Z"
+    },
+    {
+      "id": "65edd520-31ec-467a-b9e5-6ab4a192cc5b",
+      "patientId": "pat-marielle",
+      "periodStart": "2026-07-10T13:31:23.801Z",
+      "periodEnd": "2026-07-17T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "ec0d313f-3bf6-4815-a38f-99b3671b79ed",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-17T13:31:23.801Z",
+      "createdAt": "2026-07-17T13:31:23.801Z"
+    },
+    {
+      "id": "4eb3d204-8e8b-41ba-be1c-dd4a22205039",
+      "patientId": "pat-lucien",
+      "periodStart": "2026-06-26T13:31:23.801Z",
+      "periodEnd": "2026-07-03T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "801bb738-4324-4bd5-afe2-918a850da57a",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-03T13:31:23.801Z",
+      "createdAt": "2026-07-03T13:31:23.801Z"
+    },
+    {
+      "id": "274eda9d-c46d-4813-96b3-3cabbb553dd8",
+      "patientId": "pat-lucien",
+      "periodStart": "2026-07-10T13:31:23.801Z",
+      "periodEnd": "2026-07-17T13:31:23.801Z",
+      "narrative": "Résumé bihebdomadaire généré à partir des notes de visite. Signes vitaux dans les limites attendues; bonne observance du traitement. Voir les graphiques d'évolution et les photos joints.",
+      "token": "08a76095-22ea-4e24-a4ae-46aa6470afd4",
+      "tokenExpiresAt": "2026-09-22T13:31:23.801Z",
+      "sentAt": "2026-07-17T13:31:23.801Z",
+      "createdAt": "2026-07-17T13:31:23.801Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "fbb26a95-aaed-46a9-bdcc-05e7919eba31",
+      "patientId": "pat-antoine",
+      "periodLabel": "Mai 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-eugene",
+      "paidByPaymentMethodId": "pm-eugene-card",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "cfda6b96-e6cc-43fe-9861-838973482d96",
+      "patientId": "pat-marielle",
+      "periodLabel": "Mai 2026",
+      "baseFee": 60,
+      "supplyItems": [
+        {
+          "label": "Matériel de pansement",
+          "amount": 8
+        },
+        {
+          "label": "Gants stériles (boîte)",
+          "amount": 3
+        }
+      ],
+      "total": 71,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-nadege",
+      "paidByPaymentMethodId": "pm-nadege-card",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "3125ff11-55e1-4b83-b656-43dbc5380b93",
+      "patientId": "pat-lucien",
+      "periodLabel": "Mai 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-carlos",
+      "paidByPaymentMethodId": "pm-carlos-card",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "b6e696ae-0c48-4a26-97e0-798c499ccb93",
+      "patientId": "pat-antoine",
+      "periodLabel": "Juin 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-marise",
+      "paidByPaymentMethodId": "pm-marise-paypal",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "911f9647-9b97-4862-9c85-c1308c9998f6",
+      "patientId": "pat-marielle",
+      "periodLabel": "Juin 2026",
+      "baseFee": 60,
+      "supplyItems": [
+        {
+          "label": "Matériel de pansement",
+          "amount": 8
+        },
+        {
+          "label": "Gants stériles (boîte)",
+          "amount": 3
+        }
+      ],
+      "total": 71,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-nadege",
+      "paidByPaymentMethodId": "pm-nadege-card",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "97c93fd0-d062-46ba-bb9a-134abfecf25f",
+      "patientId": "pat-lucien",
+      "periodLabel": "Juin 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PAID",
+      "dueDate": "2026-07-14T13:31:23.801Z",
+      "paidAt": "2026-07-16T13:31:23.801Z",
+      "paidByUserId": "fam-carlos",
+      "paidByPaymentMethodId": "pm-carlos-card",
+      "createdAt": "2026-06-19T13:31:23.801Z"
+    },
+    {
+      "id": "31f7908e-4763-44d8-837d-0e08805d9b4e",
+      "patientId": "pat-antoine",
+      "periodLabel": "Juillet 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PENDING",
+      "dueDate": "2026-07-29T13:31:23.801Z",
+      "createdAt": "2026-07-21T13:31:23.801Z"
+    },
+    {
+      "id": "97f9bf0f-3a96-4528-b96a-df1023ee17dd",
+      "patientId": "pat-marielle",
+      "periodLabel": "Juillet 2026",
+      "baseFee": 60,
+      "supplyItems": [
+        {
+          "label": "Matériel de pansement",
+          "amount": 8
+        },
+        {
+          "label": "Gants stériles (boîte)",
+          "amount": 3
+        }
+      ],
+      "total": 71,
+      "currency": "USD",
+      "status": "PENDING",
+      "dueDate": "2026-07-29T13:31:23.801Z",
+      "createdAt": "2026-07-21T13:31:23.801Z"
+    },
+    {
+      "id": "542d1c3b-b7b5-4cb5-90f8-cc95f3d25280",
+      "patientId": "pat-lucien",
+      "periodLabel": "Juillet 2026",
+      "baseFee": 55,
+      "supplyItems": [
+        {
+          "label": "Bandelettes de test",
+          "amount": 5
+        }
+      ],
+      "total": 60,
+      "currency": "USD",
+      "status": "PENDING",
+      "dueDate": "2026-07-29T13:31:23.802Z",
+      "createdAt": "2026-07-21T13:31:23.802Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "ef555259-d754-439c-8716-5efc2955581d",
+      "patientId": "pat-antoine",
+      "senderId": "fam-eugene",
+      "senderName": "Eugene Remy",
+      "senderRole": "FAMILY",
+      "body": "Bonjour Marjorie, merci pour le dernier rapport. Comment évolue sa tension cette semaine ?",
+      "createdAt": "2026-07-18T13:31:23.802Z"
+    },
+    {
+      "id": "d22a556d-1390-41e7-94b1-748e9a174a0b",
+      "patientId": "pat-antoine",
+      "senderId": "nurse-marjorie",
+      "senderName": "Marjorie Pierre, RN",
+      "senderRole": "NURSE",
+      "body": "Bonjour Eugène — sa tension était un peu élevée mardi (186/112), j'ai donc contacté la clinique tout de suite. Elle est revenue à la normale lors de la visite d'aujourd'hui.",
+      "createdAt": "2026-07-19T13:31:23.802Z"
+    }
+  ],
+  "medicationSchedules": [
+    {
+      "id": "e871d5e9-6395-4c61-941b-4a9b61d013da",
+      "patientId": "pat-antoine",
+      "name": "Metformine",
+      "dosage": "500 mg",
+      "frequency": "Deux fois par jour",
+      "refillDate": "2026-07-30T13:31:23.799Z"
+    },
+    {
+      "id": "e2ad8530-5301-4901-a640-047f76449261",
+      "patientId": "pat-antoine",
+      "name": "Lisinopril",
+      "dosage": "10 mg",
+      "frequency": "Une fois par jour",
+      "refillDate": "2026-08-07T13:31:23.800Z"
+    },
+    {
+      "id": "f8e0e20b-da39-4993-a8f9-9516a0a4ba58",
+      "patientId": "pat-marielle",
+      "name": "Amoxicilline",
+      "dosage": "500 mg",
+      "frequency": "Trois fois par jour",
+      "refillDate": "2026-07-26T13:31:23.800Z"
+    },
+    {
+      "id": "dced67d7-e25e-4a44-9654-ec9e251219c9",
+      "patientId": "pat-lucien",
+      "name": "Furosémide",
+      "dosage": "20 mg",
+      "frequency": "Une fois par jour",
+      "refillDate": "2026-08-13T13:31:23.800Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "bfe65571-8723-4702-ab67-c9806232f60e",
+      "userId": "nurse-marjorie",
+      "userName": "Marjorie Pierre, RN",
+      "action": "LOGOUT",
+      "targetType": "User",
+      "targetId": "nurse-marjorie",
+      "createdAt": "2026-07-24T19:48:52.946Z"
+    },
+    {
+      "id": "7aa3b9c4-1f68-43ba-b770-98077ff6c7a8",
+      "userId": "nurse-marjorie",
+      "userName": "Marjorie Pierre, RN",
+      "action": "LOGIN",
+      "targetType": "User",
+      "targetId": "nurse-marjorie",
+      "createdAt": "2026-07-24T19:48:16.196Z"
+    },
+    {
+      "id": "fa0fe05d-220f-4483-ba5c-5217f2fc4fe5",
+      "userId": "advisor-nadine",
+      "userName": "Nadine Bellevue",
+      "action": "LOGOUT",
+      "targetType": "User",
+      "targetId": "advisor-nadine",
+      "createdAt": "2026-07-24T19:47:19.902Z"
+    },
+    {
+      "id": "8046ddcd-7499-40fd-8d79-8375bbfe1120",
+      "userId": "advisor-nadine",
+      "userName": "Nadine Bellevue",
+      "action": "LOGIN",
+      "targetType": "User",
+      "targetId": "advisor-nadine",
+      "createdAt": "2026-07-24T19:47:14.939Z"
+    },
+    {
+      "id": "e04be393-c562-43b8-b433-78b5088b03db",
+      "userId": "advisor-nadine",
+      "userName": "Nadine Bellevue",
+      "action": "LOGOUT",
+      "targetType": "User",
+      "targetId": "advisor-nadine",
+      "createdAt": "2026-07-24T18:52:57.450Z"
+    },
+    {
+      "id": "946fe885-416f-4e97-bbab-001502b4c39b",
+      "userId": "advisor-nadine",
+      "userName": "Nadine Bellevue",
+      "action": "LOGIN",
+      "targetType": "User",
+      "targetId": "advisor-nadine",
+      "createdAt": "2026-07-24T18:52:52.126Z"
+    },
+    {
+      "id": "84a5a82c-9be0-474d-a717-b17bab850738",
+      "userId": "advisor-nadine",
+      "userName": "Nadine Bellevue",
+      "action": "LOGOUT",
+      "targetType": "User",
+      "targetId": "advisor-nadine",
+      "createdAt": "2026-07-24T13:40:59.942Z"
+    }
+  ],
+  "emailLog": [],
+  "whatsappLog": [],
+  "caregiverProfiles": [
+    {
+      "id": "cg-marjorie",
+      "userId": "nurse-marjorie",
+      "photoUrl": "/credentials/avatar-marjorie.svg",
+      "credentialTitle": "Infirmière Diplômée d'État (IDE)",
+      "licenseNumber": "MSPP-IDE-2010-04471",
+      "cin": "07-12-01-1985-04-01123",
+      "school": "Faculté des Sciences Infirmières de Léogâne",
+      "graduationYear": 2010,
+      "yearsExperience": 15,
+      "languages": [
+        "Créole haïtien",
+        "Français"
+      ],
+      "bio": "Marjorie exerce les soins infirmiers à domicile à Jacmel depuis plus de 12 ans, avec une expertise particulière en suivi de l'hypertension, du diabète et des maladies cardiaques chroniques chez les personnes âgées.",
+      "diplomaUrl": "/credentials/diploma-marjorie.svg",
+      "verifiedByUserId": "advisor-nadine",
+      "verifiedAt": "2026-01-07T14:31:23.799Z"
+    },
+    {
+      "id": "cg-roseline",
+      "userId": "nurse-roseline",
+      "photoUrl": "/credentials/avatar-roseline.svg",
+      "credentialTitle": "Infirmière Diplômée d'État (IDE)",
+      "licenseNumber": "MSPP-IDE-2017-08823",
+      "cin": "03-01-01-1992-09-00789",
+      "school": "Université Notre-Dame d'Haïti — École des Sciences Infirmières",
+      "graduationYear": 2017,
+      "yearsExperience": 8,
+      "languages": [
+        "Créole haïtien",
+        "Français",
+        "Anglais (notions)"
+      ],
+      "bio": "Rose-Line s'est jointe à Santeplis pour accompagner la croissance de l'équipe. Elle est spécialisée en soins de plaies et en insuffisance cardiaque, et a rejoint l'équipe de Jacmel après six ans en milieu hospitalier.",
+      "diplomaUrl": "/credentials/diploma-roseline.svg",
+      "verifiedByUserId": "advisor-nadine",
+      "verifiedAt": "2026-03-31T13:31:23.799Z"
+    }
+  ],
+  "caregiverTimeOff": [
+    {
+      "id": "f3cd3aef-4326-4688-82c7-362e0d34519e",
+      "userId": "nurse-marjorie",
+      "type": "VACATION",
+      "startDate": "2026-05-25T13:31:23.799Z",
+      "endDate": "2026-05-29T13:31:23.799Z",
+      "note": "Congé annuel — voyage en famille.",
+      "createdAt": "2026-05-10T13:31:23.799Z"
+    },
+    {
+      "id": "bf25217f-2ea5-42ab-a098-2c385c170b91",
+      "userId": "nurse-marjorie",
+      "type": "SICK",
+      "startDate": "2026-07-04T13:31:23.799Z",
+      "endDate": "2026-07-05T13:31:23.799Z",
+      "note": "Grippe.",
+      "createdAt": "2026-07-04T13:31:23.799Z"
+    },
+    {
+      "id": "45a8e345-9c30-4497-aac8-12e8b931cd9e",
+      "userId": "nurse-roseline",
+      "type": "VACATION",
+      "startDate": "2026-08-03T13:31:23.799Z",
+      "endDate": "2026-08-07T13:31:23.799Z",
+      "note": "Congé approuvé — sera remplacée temporairement au besoin.",
+      "createdAt": "2026-07-19T13:31:23.799Z"
+    }
+  ],
+  "inventoryItems": [
+    {
+      "id": "stethoscope",
+      "name": "Stéthoscope",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "bp-monitor",
+      "name": "Tensiomètre (brassard à tension artérielle)",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "thermometer",
+      "name": "Thermomètre digital",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "thermometer-covers",
+      "name": "Housses de thermomètre (protège-embout)",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0.05,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 360,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "pulse-oximeter",
+      "name": "Oxymètre de pouls (SpO2)",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "glucometer",
+      "name": "Glucomètre",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "glucometer-lancets",
+      "name": "Lancettes pour glucomètre (piqûre digitale)",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0.1,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 270,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "glucose-strips",
+      "name": "Bandelettes réactives de glycémie",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0.35,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 270,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "flashlight",
+      "name": "Lampe de poche / stylo-lampe d'examen",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "tongue-depressors",
+      "name": "Abaisse-langues",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0.03,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 280,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "tape-measure",
+      "name": "Mètre-ruban",
+      "category": "DIAGNOSTIC",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "gloves",
+      "name": "Gants d'examen",
+      "category": "PPE",
+      "unit": "paire",
+      "unitCost": 0.1,
+      "durable": false,
+      "reorderThreshold": 100,
+      "centralStockQty": 920,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "masks",
+      "name": "Masques chirurgicaux",
+      "category": "PPE",
+      "unit": "unité",
+      "unitCost": 0.15,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 460,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "aprons",
+      "name": "Tabliers jetables",
+      "category": "PPE",
+      "unit": "unité",
+      "unitCost": 0.5,
+      "durable": false,
+      "reorderThreshold": 20,
+      "centralStockQty": 140,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "gowns",
+      "name": "Blouses de protection",
+      "category": "PPE",
+      "unit": "unité",
+      "unitCost": 1.5,
+      "durable": false,
+      "reorderThreshold": 15,
+      "centralStockQty": 74,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "hand-soap",
+      "name": "Savon à mains",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "flacon",
+      "unitCost": 2.5,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 28,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "alcohol-gel",
+      "name": "Gel hydroalcoolique",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "flacon",
+      "unitCost": 3,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 28,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "alcohol-pads",
+      "name": "Tampons alcoolisés",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "unité",
+      "unitCost": 0.03,
+      "durable": false,
+      "reorderThreshold": 100,
+      "centralStockQty": 740,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "alcohol-bottle",
+      "name": "Alcool isopropylique (flacon)",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "flacon",
+      "unitCost": 2,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 23,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "betadine-pads",
+      "name": "Compresses de Bétadine",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "unité",
+      "unitCost": 0.2,
+      "durable": false,
+      "reorderThreshold": 30,
+      "centralStockQty": 130,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "betadine-bottle",
+      "name": "Bétadine (flacon)",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "flacon",
+      "unitCost": 4,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 18,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "hydrogen-peroxide",
+      "name": "Peroxyde d'hydrogène (flacon)",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "flacon",
+      "unitCost": 2.5,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 18,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "disinfectant-wipes",
+      "name": "Lingettes désinfectantes (matériel réutilisable)",
+      "category": "HYGIENE_ANTISEPSIS",
+      "unit": "paquet",
+      "unitCost": 3.5,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 23,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "gauze",
+      "name": "Compresses de gaze stérile",
+      "category": "WOUND_CARE",
+      "unit": "paquet",
+      "unitCost": 0.75,
+      "durable": false,
+      "reorderThreshold": 20,
+      "centralStockQty": 108,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "bandage-rolls",
+      "name": "Rouleaux de bandage (Kling / Kerlix)",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 1.2,
+      "durable": false,
+      "reorderThreshold": 15,
+      "centralStockQty": 72,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "elastic-bandages",
+      "name": "Bandages élastiques (type Ace)",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 1.5,
+      "durable": false,
+      "reorderThreshold": 10,
+      "centralStockQty": 56,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "dressing-pads",
+      "name": "Compresses absorbantes (ABD)",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 0.6,
+      "durable": false,
+      "reorderThreshold": 20,
+      "centralStockQty": 88,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "sterile-drapes",
+      "name": "Champs stériles",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 1,
+      "durable": false,
+      "reorderThreshold": 15,
+      "centralStockQty": 54,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "suture-kits",
+      "name": "Kits de suture",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 8,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 18,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "straight-scissors",
+      "name": "Ciseaux droits",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "bandage-scissors",
+      "name": "Ciseaux à bandage",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "tweezers",
+      "name": "Pinces (précelles)",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "irrigation-trays",
+      "name": "Plateaux d'irrigation",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 2.5,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 21,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "tourniquets",
+      "name": "Garrots",
+      "category": "WOUND_CARE",
+      "unit": "unité",
+      "unitCost": 0,
+      "durable": true,
+      "reorderThreshold": 1,
+      "centralStockQty": 2,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "sterile-saline",
+      "name": "Sérum physiologique stérile (solution saline)",
+      "category": "SOLUTIONS",
+      "unit": "flacon",
+      "unitCost": 1.8,
+      "durable": false,
+      "reorderThreshold": 10,
+      "centralStockQty": 44,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "sterile-water",
+      "name": "Eau stérile",
+      "category": "SOLUTIONS",
+      "unit": "flacon",
+      "unitCost": 1.5,
+      "durable": false,
+      "reorderThreshold": 10,
+      "centralStockQty": 46,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "dakins-solution",
+      "name": "Solution de Dakin",
+      "category": "SOLUTIONS",
+      "unit": "flacon",
+      "unitCost": 3.5,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 18,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "acetic-acid",
+      "name": "Solution d'acide acétique",
+      "category": "SOLUTIONS",
+      "unit": "flacon",
+      "unitCost": 3,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 18,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "syringes",
+      "name": "Seringues",
+      "category": "INJECTION",
+      "unit": "unité",
+      "unitCost": 0.25,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 270,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "needles",
+      "name": "Aiguilles",
+      "category": "INJECTION",
+      "unit": "unité",
+      "unitCost": 0.15,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 270,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "sterile-qtips",
+      "name": "Cotons-tiges stériles",
+      "category": "INJECTION",
+      "unit": "unité",
+      "unitCost": 0.05,
+      "durable": false,
+      "reorderThreshold": 50,
+      "centralStockQty": 270,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "medboxes",
+      "name": "Piluliers / boîtes à médicaments",
+      "category": "MEDICATION_MGMT",
+      "unit": "unité",
+      "unitCost": 2,
+      "durable": false,
+      "reorderThreshold": 5,
+      "centralStockQty": 26,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "sharps-container",
+      "name": "Conteneur à objets tranchants (boîte à aiguilles)",
+      "category": "SAFETY_WASTE",
+      "unit": "unité",
+      "unitCost": 4,
+      "durable": false,
+      "reorderThreshold": 3,
+      "centralStockQty": 13,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    },
+    {
+      "id": "biohazard-bags",
+      "name": "Sacs à déchets biomédicaux",
+      "category": "SAFETY_WASTE",
+      "unit": "unité",
+      "unitCost": 0.2,
+      "durable": false,
+      "reorderThreshold": 30,
+      "centralStockQty": 130,
+      "createdAt": "2026-01-05T14:31:23.800Z"
+    }
+  ],
+  "caregiverStock": [
+    {
+      "id": "9cdfa488-3e20-4da2-bcde-c43f63b4201d",
+      "nurseId": "nurse-marjorie",
+      "itemId": "stethoscope",
+      "quantity": 1
+    },
+    {
+      "id": "22cf5f07-0eb6-4518-9022-fcab6beb24b9",
+      "nurseId": "nurse-marjorie",
+      "itemId": "bp-monitor",
+      "quantity": 1
+    },
+    {
+      "id": "762d24b8-ae6d-4cb7-9165-ca06cdad9bc1",
+      "nurseId": "nurse-marjorie",
+      "itemId": "thermometer",
+      "quantity": 1
+    },
+    {
+      "id": "d9e81ef1-c3a2-470e-8d5e-11260f3fbaf4",
+      "nurseId": "nurse-marjorie",
+      "itemId": "pulse-oximeter",
+      "quantity": 1
+    },
+    {
+      "id": "a4541b80-01a9-49ae-8ec4-d14f5497abf5",
+      "nurseId": "nurse-marjorie",
+      "itemId": "glucometer",
+      "quantity": 1
+    },
+    {
+      "id": "fbed6ce3-432e-472e-ac6d-081244a4c9a7",
+      "nurseId": "nurse-marjorie",
+      "itemId": "flashlight",
+      "quantity": 1
+    },
+    {
+      "id": "ad2d3bb8-d2d2-4964-ae19-541552885f19",
+      "nurseId": "nurse-marjorie",
+      "itemId": "tape-measure",
+      "quantity": 1
+    },
+    {
+      "id": "f20df009-b8aa-40dd-ba5c-f09467de4331",
+      "nurseId": "nurse-marjorie",
+      "itemId": "straight-scissors",
+      "quantity": 1
+    },
+    {
+      "id": "152a7953-e74e-48c0-b4dc-52837e53fd7a",
+      "nurseId": "nurse-marjorie",
+      "itemId": "bandage-scissors",
+      "quantity": 1
+    },
+    {
+      "id": "d5f66f18-ab9a-48b9-9215-663e3f3708f8",
+      "nurseId": "nurse-marjorie",
+      "itemId": "tweezers",
+      "quantity": 1
+    },
+    {
+      "id": "03af95d2-bd35-4537-8b92-40b0752a85ab",
+      "nurseId": "nurse-marjorie",
+      "itemId": "tourniquets",
+      "quantity": 1
+    },
+    {
+      "id": "df1075a6-c4b6-43b3-81a1-d4031a1998a3",
+      "nurseId": "nurse-marjorie",
+      "itemId": "thermometer-covers",
+      "quantity": 20
+    },
+    {
+      "id": "3ae90a4a-3ce9-4ece-b763-5f84e7649179",
+      "nurseId": "nurse-marjorie",
+      "itemId": "glucometer-lancets",
+      "quantity": 15
+    },
+    {
+      "id": "cce2ad8c-b195-40e0-80a3-875fc8c4e261",
+      "nurseId": "nurse-marjorie",
+      "itemId": "glucose-strips",
+      "quantity": 12
+    },
+    {
+      "id": "047761c3-c629-4459-a8d0-0efd57d73482",
+      "nurseId": "nurse-marjorie",
+      "itemId": "tongue-depressors",
+      "quantity": 10
+    },
+    {
+      "id": "80f5d036-6b2c-47cf-905e-d30d211222eb",
+      "nurseId": "nurse-marjorie",
+      "itemId": "gloves",
+      "quantity": 40
+    },
+    {
+      "id": "94d0f8d7-7742-4c7b-969e-02844c7e1b23",
+      "nurseId": "nurse-marjorie",
+      "itemId": "masks",
+      "quantity": 20
+    },
+    {
+      "id": "3bf49d38-d68d-4ae0-ab1d-8f84c9abc5f1",
+      "nurseId": "nurse-marjorie",
+      "itemId": "aprons",
+      "quantity": 5
+    },
+    {
+      "id": "856989a9-0faf-4157-86bf-fc58cd407742",
+      "nurseId": "nurse-marjorie",
+      "itemId": "gowns",
+      "quantity": 3
+    },
+    {
+      "id": "8876d757-9a0b-4a73-bc6d-6c44db31dfd5",
+      "nurseId": "nurse-marjorie",
+      "itemId": "hand-soap",
+      "quantity": 1
+    },
+    {
+      "id": "f8c66ad5-042c-44a5-a3e4-0e12e3937f96",
+      "nurseId": "nurse-marjorie",
+      "itemId": "alcohol-gel",
+      "quantity": 1
+    },
+    {
+      "id": "28761041-05cf-4c20-9e13-3096ed97ca0d",
+      "nurseId": "nurse-marjorie",
+      "itemId": "alcohol-pads",
+      "quantity": 30
+    },
+    {
+      "id": "da900766-53ea-4396-9662-83ab3c0c2577",
+      "nurseId": "nurse-marjorie",
+      "itemId": "alcohol-bottle",
+      "quantity": 1
+    },
+    {
+      "id": "c834c102-7412-46d6-af98-0c49caa67da4",
+      "nurseId": "nurse-marjorie",
+      "itemId": "betadine-pads",
+      "quantity": 10
+    },
+    {
+      "id": "37d4eedb-8ccd-4c8b-8f04-fccdfb5dc845",
+      "nurseId": "nurse-marjorie",
+      "itemId": "betadine-bottle",
+      "quantity": 1
+    },
+    {
+      "id": "d276a6d4-9fa8-45e2-adc9-6b836dbd900d",
+      "nurseId": "nurse-marjorie",
+      "itemId": "hydrogen-peroxide",
+      "quantity": 1
+    },
+    {
+      "id": "7854749c-708a-46d2-a9b6-64b0bf8debb8",
+      "nurseId": "nurse-marjorie",
+      "itemId": "disinfectant-wipes",
+      "quantity": 1
+    },
+    {
+      "id": "fccfbe36-b939-4de5-99f2-4c7e8486632f",
+      "nurseId": "nurse-marjorie",
+      "itemId": "gauze",
+      "quantity": 4
+    },
+    {
+      "id": "8caf5c9a-0d10-40d0-a3de-a397ff2f2383",
+      "nurseId": "nurse-marjorie",
+      "itemId": "bandage-rolls",
+      "quantity": 4
+    },
+    {
+      "id": "3f162dc1-c155-4258-abe8-6142351811c9",
+      "nurseId": "nurse-marjorie",
+      "itemId": "elastic-bandages",
+      "quantity": 2
+    },
+    {
+      "id": "a170947a-bd9f-415e-b4c0-7198ca94a783",
+      "nurseId": "nurse-marjorie",
+      "itemId": "dressing-pads",
+      "quantity": 4
+    },
+    {
+      "id": "bf116284-98d8-4780-840b-de4a68fd6ad0",
+      "nurseId": "nurse-marjorie",
+      "itemId": "sterile-drapes",
+      "quantity": 3
+    },
+    {
+      "id": "fb684e52-dc45-474a-94c5-140bdc4b2f36",
+      "nurseId": "nurse-marjorie",
+      "itemId": "suture-kits",
+      "quantity": 1
+    },
+    {
+      "id": "13537b3b-ab05-4ddb-9ec3-b527efbce848",
+      "nurseId": "nurse-marjorie",
+      "itemId": "irrigation-trays",
+      "quantity": 2
+    },
+    {
+      "id": "c04cef50-7e30-4c92-80df-085ce4c279c3",
+      "nurseId": "nurse-marjorie",
+      "itemId": "sterile-saline",
+      "quantity": 3
+    },
+    {
+      "id": "a305f955-3526-412f-995e-54fdb54cbf59",
+      "nurseId": "nurse-marjorie",
+      "itemId": "sterile-water",
+      "quantity": 2
+    },
+    {
+      "id": "441e6756-c3f8-45d1-b725-91ca5a7f495c",
+      "nurseId": "nurse-marjorie",
+      "itemId": "dakins-solution",
+      "quantity": 1
+    },
+    {
+      "id": "65698310-0eb3-4b24-8f2b-bb0a7f577250",
+      "nurseId": "nurse-marjorie",
+      "itemId": "acetic-acid",
+      "quantity": 1
+    },
+    {
+      "id": "dfaa1add-bb6d-4365-be43-04682c94bb3b",
+      "nurseId": "nurse-marjorie",
+      "itemId": "syringes",
+      "quantity": 15
+    },
+    {
+      "id": "61a49195-369f-44cf-8a47-5c7ad6c97bd8",
+      "nurseId": "nurse-marjorie",
+      "itemId": "needles",
+      "quantity": 15
+    },
+    {
+      "id": "24fa3e4d-2ec3-42c0-89d0-840281fe0488",
+      "nurseId": "nurse-marjorie",
+      "itemId": "sterile-qtips",
+      "quantity": 15
+    },
+    {
+      "id": "034b33ee-2a3d-49e7-ad17-57f6c5860b29",
+      "nurseId": "nurse-marjorie",
+      "itemId": "medboxes",
+      "quantity": 2
+    },
+    {
+      "id": "a7d07383-0bd6-4a13-8c1a-1515076e8dd0",
+      "nurseId": "nurse-marjorie",
+      "itemId": "sharps-container",
+      "quantity": 1
+    },
+    {
+      "id": "6ddd648b-8a88-493a-a45e-7c8bebd9a7ac",
+      "nurseId": "nurse-marjorie",
+      "itemId": "biohazard-bags",
+      "quantity": 10
+    },
+    {
+      "id": "831c7cdc-77dd-42b2-8f05-40c53f64b1ee",
+      "nurseId": "nurse-roseline",
+      "itemId": "stethoscope",
+      "quantity": 1
+    },
+    {
+      "id": "270a1901-a0b0-4a50-9705-5133d3ef3c5f",
+      "nurseId": "nurse-roseline",
+      "itemId": "bp-monitor",
+      "quantity": 1
+    },
+    {
+      "id": "e8058782-ce60-4907-ae11-300d9e186f82",
+      "nurseId": "nurse-roseline",
+      "itemId": "thermometer",
+      "quantity": 1
+    },
+    {
+      "id": "07519e1f-3ef2-406d-bdc3-7612c6ee6470",
+      "nurseId": "nurse-roseline",
+      "itemId": "pulse-oximeter",
+      "quantity": 1
+    },
+    {
+      "id": "df662005-7f1e-4304-8178-e072df95ee63",
+      "nurseId": "nurse-roseline",
+      "itemId": "glucometer",
+      "quantity": 1
+    },
+    {
+      "id": "6a00ef22-54fd-4885-a85e-27d22ec247c5",
+      "nurseId": "nurse-roseline",
+      "itemId": "flashlight",
+      "quantity": 1
+    },
+    {
+      "id": "162f3a61-7f49-4e30-a44b-62a07d300a06",
+      "nurseId": "nurse-roseline",
+      "itemId": "tape-measure",
+      "quantity": 1
+    },
+    {
+      "id": "bb196345-8c6b-4d3c-972b-a2143d955756",
+      "nurseId": "nurse-roseline",
+      "itemId": "straight-scissors",
+      "quantity": 1
+    },
+    {
+      "id": "395605cb-df0c-48ee-8b8b-52a0afdc1690",
+      "nurseId": "nurse-roseline",
+      "itemId": "bandage-scissors",
+      "quantity": 1
+    },
+    {
+      "id": "a8d815f7-1b42-464c-8957-1216b3657c61",
+      "nurseId": "nurse-roseline",
+      "itemId": "tweezers",
+      "quantity": 1
+    },
+    {
+      "id": "917aec18-a565-4c20-ad2b-6cbe77e24062",
+      "nurseId": "nurse-roseline",
+      "itemId": "tourniquets",
+      "quantity": 1
+    },
+    {
+      "id": "c65fd669-e490-423b-bcf1-0c4e17334898",
+      "nurseId": "nurse-roseline",
+      "itemId": "thermometer-covers",
+      "quantity": 20
+    },
+    {
+      "id": "9e65ffd0-5841-49e9-88ea-59c4b3745565",
+      "nurseId": "nurse-roseline",
+      "itemId": "glucometer-lancets",
+      "quantity": 15
+    },
+    {
+      "id": "d9fbea8e-7af3-43a2-b616-2078f7a43e31",
+      "nurseId": "nurse-roseline",
+      "itemId": "glucose-strips",
+      "quantity": 15
+    },
+    {
+      "id": "491dbeed-f88f-409b-9d3f-b1406c215606",
+      "nurseId": "nurse-roseline",
+      "itemId": "tongue-depressors",
+      "quantity": 10
+    },
+    {
+      "id": "bebc0ebf-a263-4e69-a9ee-39dc7ba81a2b",
+      "nurseId": "nurse-roseline",
+      "itemId": "gloves",
+      "quantity": 40
+    },
+    {
+      "id": "9dfeb518-57e3-44b6-9677-4f9d47bdabf3",
+      "nurseId": "nurse-roseline",
+      "itemId": "masks",
+      "quantity": 20
+    },
+    {
+      "id": "545489ba-f800-49bc-9c32-cbc8f50de679",
+      "nurseId": "nurse-roseline",
+      "itemId": "aprons",
+      "quantity": 5
+    },
+    {
+      "id": "970a6896-c97f-4cca-865e-2a7ea23cbd2d",
+      "nurseId": "nurse-roseline",
+      "itemId": "gowns",
+      "quantity": 3
+    },
+    {
+      "id": "a19bad43-973a-442c-9154-d516dd3396c2",
+      "nurseId": "nurse-roseline",
+      "itemId": "hand-soap",
+      "quantity": 1
+    },
+    {
+      "id": "e4c8b888-1ef7-4a36-a94c-1aa2c38802ac",
+      "nurseId": "nurse-roseline",
+      "itemId": "alcohol-gel",
+      "quantity": 1
+    },
+    {
+      "id": "dcd551c2-9949-40a3-91ee-2ba00d9f9f6c",
+      "nurseId": "nurse-roseline",
+      "itemId": "alcohol-pads",
+      "quantity": 30
+    },
+    {
+      "id": "87b9ee55-acc1-4bad-9bee-407372acf364",
+      "nurseId": "nurse-roseline",
+      "itemId": "alcohol-bottle",
+      "quantity": 1
+    },
+    {
+      "id": "6e09f3c5-4deb-4bcc-9e30-665110832cb3",
+      "nurseId": "nurse-roseline",
+      "itemId": "betadine-pads",
+      "quantity": 10
+    },
+    {
+      "id": "112b45f0-79db-47c2-aa6f-c5b71f740783",
+      "nurseId": "nurse-roseline",
+      "itemId": "betadine-bottle",
+      "quantity": 1
+    },
+    {
+      "id": "3cc82307-3c13-4bd4-b2ac-601e1f362b45",
+      "nurseId": "nurse-roseline",
+      "itemId": "hydrogen-peroxide",
+      "quantity": 1
+    },
+    {
+      "id": "677e5462-5fea-404c-9702-4c5ec1e36fd3",
+      "nurseId": "nurse-roseline",
+      "itemId": "disinfectant-wipes",
+      "quantity": 1
+    },
+    {
+      "id": "bfd573d0-58f9-458f-84e5-563895256fed",
+      "nurseId": "nurse-roseline",
+      "itemId": "gauze",
+      "quantity": 6
+    },
+    {
+      "id": "0176cca7-e677-4a73-987e-3668ae3746b0",
+      "nurseId": "nurse-roseline",
+      "itemId": "bandage-rolls",
+      "quantity": 4
+    },
+    {
+      "id": "bee7d604-a609-416e-82a3-a07f753572ef",
+      "nurseId": "nurse-roseline",
+      "itemId": "elastic-bandages",
+      "quantity": 2
+    },
+    {
+      "id": "20d8fa0f-68a0-48a2-8aa8-06d91a7312c5",
+      "nurseId": "nurse-roseline",
+      "itemId": "dressing-pads",
+      "quantity": 6
+    },
+    {
+      "id": "1fbfce62-4fe2-47e9-affe-ab5c6995acb0",
+      "nurseId": "nurse-roseline",
+      "itemId": "sterile-drapes",
+      "quantity": 3
+    },
+    {
+      "id": "f129ca3c-1fc4-4c10-ad42-2386835a82bd",
+      "nurseId": "nurse-roseline",
+      "itemId": "suture-kits",
+      "quantity": 1
+    },
+    {
+      "id": "f1ac1143-adad-4379-9fae-e566afd5e19f",
+      "nurseId": "nurse-roseline",
+      "itemId": "irrigation-trays",
+      "quantity": 2
+    },
+    {
+      "id": "2de90dde-36ab-436a-a1a1-b05dde931329",
+      "nurseId": "nurse-roseline",
+      "itemId": "sterile-saline",
+      "quantity": 3
+    },
+    {
+      "id": "5425f231-c08c-4aaf-bb13-0dfbd869ef1e",
+      "nurseId": "nurse-roseline",
+      "itemId": "sterile-water",
+      "quantity": 2
+    },
+    {
+      "id": "7050a9f5-7327-421a-b6ad-5212cea565bf",
+      "nurseId": "nurse-roseline",
+      "itemId": "dakins-solution",
+      "quantity": 1
+    },
+    {
+      "id": "a6ff3c51-cbf9-4b74-a68b-98278dbe9649",
+      "nurseId": "nurse-roseline",
+      "itemId": "acetic-acid",
+      "quantity": 1
+    },
+    {
+      "id": "04c51d2d-ff3f-46ab-99b8-901e37add788",
+      "nurseId": "nurse-roseline",
+      "itemId": "syringes",
+      "quantity": 15
+    },
+    {
+      "id": "2220d4b8-fed6-4794-81ac-63cbe2128165",
+      "nurseId": "nurse-roseline",
+      "itemId": "needles",
+      "quantity": 15
+    },
+    {
+      "id": "533972b2-026a-4083-9426-41b01408ad38",
+      "nurseId": "nurse-roseline",
+      "itemId": "sterile-qtips",
+      "quantity": 15
+    },
+    {
+      "id": "b7516958-e02d-4199-8055-2d95226cf380",
+      "nurseId": "nurse-roseline",
+      "itemId": "medboxes",
+      "quantity": 2
+    },
+    {
+      "id": "a98f7d88-1902-4739-9e0a-f627480d91c5",
+      "nurseId": "nurse-roseline",
+      "itemId": "sharps-container",
+      "quantity": 1
+    },
+    {
+      "id": "650bcf39-60fd-4e0c-b45c-d6d27044acf4",
+      "nurseId": "nurse-roseline",
+      "itemId": "biohazard-bags",
+      "quantity": 10
+    }
+  ],
+  "stockTransactions": [
+    {
+      "id": "dd88a58a-0322-444d-9c5e-4d9e0a524434",
+      "itemId": "stethoscope",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "c29258f8-841f-4745-bdbd-107fae510aab",
+      "itemId": "bp-monitor",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "eaac9132-edee-4b98-a2fc-9e8404798a34",
+      "itemId": "thermometer",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "bae0978e-5913-48b9-9979-fe2d157e1d53",
+      "itemId": "pulse-oximeter",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "c4ee1ebf-462a-4afa-861c-3e251de806d7",
+      "itemId": "glucometer",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "7706b1c9-d5f3-44de-9a72-a91e972b2e5b",
+      "itemId": "flashlight",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "f330c77f-c99c-415c-a851-adaa727b189f",
+      "itemId": "tape-measure",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "d4fa29e5-a34a-4b87-8e1e-038fe1667016",
+      "itemId": "straight-scissors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "fc96af0f-532a-495f-bd6a-85350b776152",
+      "itemId": "bandage-scissors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "50534875-b7e9-4b56-8d3b-d831d547e5e3",
+      "itemId": "tweezers",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "91fa8d02-6b13-47e3-a3f0-855c6b48def3",
+      "itemId": "tourniquets",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "6262a29d-6427-4aee-a62c-0a6b73aa65be",
+      "itemId": "thermometer-covers",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 20,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "c9400921-eb47-4a7a-a049-9cf8a2184a10",
+      "itemId": "glucometer-lancets",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "df7393eb-9b69-402a-bcd4-a9d714dae146",
+      "itemId": "glucose-strips",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "ee6fd687-2390-41c2-944a-087aa5de824d",
+      "itemId": "tongue-depressors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "7af5d5c4-0b20-445b-87ed-309228bb9eb0",
+      "itemId": "gloves",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 40,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "20a3b0da-e350-4eb3-b715-21e4fa87cc63",
+      "itemId": "masks",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 20,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "6b2c05b2-28a5-4841-866e-cc6bc994e881",
+      "itemId": "aprons",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 5,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "a23b103f-688d-4b1c-b9a0-a1b54613f6b8",
+      "itemId": "gowns",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "3e6ae8eb-8b78-40d4-b22a-3059ccb570a7",
+      "itemId": "hand-soap",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "9e0f63b7-6e48-4513-859a-be0bad010ae2",
+      "itemId": "alcohol-gel",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "b025f5b1-4d75-4de3-96c5-29778464aae4",
+      "itemId": "alcohol-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 30,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "20b2eee9-8825-49e6-aca2-50b898edbd12",
+      "itemId": "alcohol-bottle",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "629fdd14-2cb4-4a44-a432-ccdb1d4b483e",
+      "itemId": "betadine-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "9d2a200a-9890-4b5a-848a-ca0defbd5570",
+      "itemId": "betadine-bottle",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "9b381029-60c5-4738-87af-4c6cf6160c04",
+      "itemId": "hydrogen-peroxide",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "0ba8446e-910a-4356-b166-749fcbf05def",
+      "itemId": "disinfectant-wipes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "6c2deb40-07b7-4158-bc0b-40a57ec61a2f",
+      "itemId": "gauze",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 6,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "f4a3c51a-4b64-42b9-9c3e-c91defd813c5",
+      "itemId": "bandage-rolls",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 4,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "15c61eab-765b-46ae-91fa-893dc528750e",
+      "itemId": "elastic-bandages",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "2f3043b8-72b5-4f2c-a364-5217a3084dae",
+      "itemId": "dressing-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 6,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "5bc26a75-0384-4fb4-88c9-fcbca8dfe89f",
+      "itemId": "sterile-drapes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "a6aa10a1-4a2e-4e2c-b3ef-c279abf89c96",
+      "itemId": "suture-kits",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "20c87b01-709f-4d08-ac13-6ff99f11372a",
+      "itemId": "irrigation-trays",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "a492f9ac-600c-477c-93cc-4468c01c7661",
+      "itemId": "sterile-saline",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "aae550d1-7714-479f-a175-9bbfdd5b1db7",
+      "itemId": "sterile-water",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "8c29329c-166a-4ec0-b676-60357724708f",
+      "itemId": "dakins-solution",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "37e189a8-9bf5-4ef4-a4a0-3961cf81ea74",
+      "itemId": "acetic-acid",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "d7354f22-58cf-460d-b287-f21be639107b",
+      "itemId": "syringes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "bb475b70-a739-46e8-a823-1e58c9ef1130",
+      "itemId": "needles",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "28785328-9d13-4e1f-8cf3-64180f043d10",
+      "itemId": "sterile-qtips",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "52ef9357-ecd8-40ae-a48d-0f429ecda43a",
+      "itemId": "medboxes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "64295e89-307b-4f27-bb9e-16d5abf82821",
+      "itemId": "sharps-container",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "d055860a-5e00-4dc8-a909-ac2f37792b26",
+      "itemId": "biohazard-bags",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-marjorie",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-01-05T14:31:23.799Z"
+    },
+    {
+      "id": "ab347830-da22-49ab-adc1-59525e3cf723",
+      "itemId": "stethoscope",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "11b187ec-da4b-4357-b752-00bf46327fbd",
+      "itemId": "bp-monitor",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "d78166b5-a301-4754-a9a5-e245d5fb9568",
+      "itemId": "thermometer",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "f343bd94-6986-4b43-a113-e945762d2630",
+      "itemId": "pulse-oximeter",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "be81094e-634a-4219-8aaa-b1a667943950",
+      "itemId": "glucometer",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "f15f80d2-8c53-4cfb-bbbb-5ab286f28eb0",
+      "itemId": "flashlight",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "ce3f30c4-18d1-42c6-bf12-54f69a245ae8",
+      "itemId": "tape-measure",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "ff5588ed-36b1-4637-8ff4-8f24745f5979",
+      "itemId": "straight-scissors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "497f85f4-a265-4c49-933e-345874c7ed27",
+      "itemId": "bandage-scissors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "93e149ee-e499-4732-bea0-664115af6dce",
+      "itemId": "tweezers",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "202cf67c-ea93-424c-8ca9-c2a7940c4229",
+      "itemId": "tourniquets",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "1ebe0078-a7a1-49f6-80cb-82be8a3e9ab2",
+      "itemId": "thermometer-covers",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 20,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "08909306-dc0c-44c8-839c-b345ec6cd03b",
+      "itemId": "glucometer-lancets",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "1d1a0cbf-4af4-4aa1-a198-acffbbae782a",
+      "itemId": "glucose-strips",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "eee37a8b-853b-46ec-aa6b-56fd9e24d922",
+      "itemId": "tongue-depressors",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "e4207d68-1e15-4502-abe8-b7904d166b1c",
+      "itemId": "gloves",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 40,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "2c6394bd-ddb8-478f-8512-a3dd20341d20",
+      "itemId": "masks",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 20,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "9dbb62da-ec04-45e9-83e4-e16b32ed288b",
+      "itemId": "aprons",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 5,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "84c9b437-d21a-451d-bc1e-cda440dcfa34",
+      "itemId": "gowns",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "ae85d8b2-731e-43fd-9816-880d007612cf",
+      "itemId": "hand-soap",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "6931acc7-cd23-4b17-8275-f2e14d254282",
+      "itemId": "alcohol-gel",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "e798ad94-d67a-41e0-a4e1-4358fc8a69dc",
+      "itemId": "alcohol-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 30,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "aef612b6-2e0a-45db-a674-13f0cb17677b",
+      "itemId": "alcohol-bottle",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "e0e526ec-c1e6-45b8-9813-d87d704d7a5e",
+      "itemId": "betadine-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "536fba55-aa24-4e5b-9d97-f529dd87d59d",
+      "itemId": "betadine-bottle",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "fa5f7f16-2a06-4aaf-ae89-8723465e74cf",
+      "itemId": "hydrogen-peroxide",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "91d2ea20-c752-4a64-b2e8-5445857643bb",
+      "itemId": "disinfectant-wipes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "00882937-42ef-4e27-93e3-462910868db3",
+      "itemId": "gauze",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 6,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "10be193c-6388-460e-90c5-7ce986506dd8",
+      "itemId": "bandage-rolls",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 4,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "8c8f83f7-d2fe-4509-a7a0-6d7a2435e4a7",
+      "itemId": "elastic-bandages",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "be288b6d-a28f-417f-acad-07b94b16f632",
+      "itemId": "dressing-pads",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 6,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "ecfc1e17-c03a-4bff-b8dc-61ee8e95b82b",
+      "itemId": "sterile-drapes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "69c0dadc-8c86-422d-9070-1c5d0658b930",
+      "itemId": "suture-kits",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "b19cbff6-4494-47ff-9b30-82cc9126aa03",
+      "itemId": "irrigation-trays",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "ecf5db72-c018-4eaa-95d6-50ae8be58cdb",
+      "itemId": "sterile-saline",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 3,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "7171458a-2383-4d87-a791-a465da82e1c9",
+      "itemId": "sterile-water",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "5ec5f0a9-3a22-4592-8709-f3e06c0ae482",
+      "itemId": "dakins-solution",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "698f43ef-af45-4066-90ab-1b9eb68d60bb",
+      "itemId": "acetic-acid",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "2eeefe88-a233-4adf-ab68-5f56db8fe2ee",
+      "itemId": "syringes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "75fbfea5-3794-4205-b408-bd9f5a5244d3",
+      "itemId": "needles",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "f2c8ff95-c9ec-4773-b429-0da3fb6419f1",
+      "itemId": "sterile-qtips",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 15,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "6128f84d-763d-410f-a41e-cfb53e157043",
+      "itemId": "medboxes",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 2,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "3a09ab96-26a0-4085-ac71-9cf426ab94f9",
+      "itemId": "sharps-container",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 1,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "77694319-4012-466f-9441-d6fd1ffd672a",
+      "itemId": "biohazard-bags",
+      "type": "DISTRIBUTE_TO_CAREGIVER",
+      "quantity": 10,
+      "nurseId": "nurse-roseline",
+      "note": "Trousse de départ",
+      "performedByUserId": "advisor-nadine",
+      "createdAt": "2026-03-26T13:31:23.799Z"
+    },
+    {
+      "id": "5caa6d3e-6a8b-4ab7-8c32-98f465262664",
+      "itemId": "gauze",
+      "type": "USE_ON_PATIENT",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "patientId": "pat-marielle",
+      "visitId": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "note": "Le patient n'avait pas ses propres fournitures.",
+      "performedByUserId": "nurse-marjorie",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "1aa89f68-ec7a-4340-841b-c4cc9458b23f",
+      "itemId": "dressing-pads",
+      "type": "USE_ON_PATIENT",
+      "quantity": 2,
+      "nurseId": "nurse-marjorie",
+      "patientId": "pat-marielle",
+      "visitId": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "note": "Le patient n'avait pas ses propres fournitures.",
+      "performedByUserId": "nurse-marjorie",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "dc4a8959-05a0-489f-9a22-a5d32fa4b6c7",
+      "itemId": "glucose-strips",
+      "type": "USE_ON_PATIENT",
+      "quantity": 3,
+      "nurseId": "nurse-marjorie",
+      "patientId": "pat-antoine",
+      "visitId": "f6210b54-8a4a-40e1-bc71-c3892b9bf22e",
+      "note": "Le patient n'avait pas ses propres fournitures.",
+      "performedByUserId": "nurse-marjorie",
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    }
+  ],
+  "supplyUsages": [
+    {
+      "id": "ec6c2ff9-b672-400d-8106-5f70c8286a99",
+      "visitId": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "itemId": "gauze",
+      "quantity": 2,
+      "unitCost": 0.75,
+      "totalCost": 1.5,
+      "billed": false,
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "d377f48a-a772-4395-ad8c-f41d9fe358ae",
+      "visitId": "8002a18a-9a32-48ff-9be1-9b7fa6cdf50a",
+      "patientId": "pat-marielle",
+      "nurseId": "nurse-marjorie",
+      "itemId": "dressing-pads",
+      "quantity": 2,
+      "unitCost": 0.6,
+      "totalCost": 1.2,
+      "billed": false,
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    },
+    {
+      "id": "925f42a4-2b39-4571-bdd3-c919cdcb5261",
+      "visitId": "f6210b54-8a4a-40e1-bc71-c3892b9bf22e",
+      "patientId": "pat-antoine",
+      "nurseId": "nurse-marjorie",
+      "itemId": "glucose-strips",
+      "quantity": 3,
+      "unitCost": 0.35,
+      "totalCost": 1.05,
+      "billed": false,
+      "createdAt": "2026-07-20T13:31:23.800Z"
+    }
+  ],
+  "billingAccounts": [
+    {
+      "id": "f132523d-360c-437f-bb89-d0563ab5a09e",
+      "patientId": "pat-antoine",
+      "status": "ACTIVE",
+      "createdAt": "2026-01-17T14:31:23.801Z"
+    },
+    {
+      "id": "473ac041-c997-41da-81fe-9f91dedf07b0",
+      "patientId": "pat-marielle",
+      "status": "ACTIVE",
+      "createdAt": "2026-02-26T14:31:23.801Z"
+    },
+    {
+      "id": "33e89992-d5b3-4938-9cc8-ea56ae374c6f",
+      "patientId": "pat-lucien",
+      "status": "ACTIVE",
+      "createdAt": "2026-04-27T13:31:23.801Z"
+    }
+  ],
+  "paymentMethods": [
+    {
+      "id": "pm-eugene-card",
+      "patientId": "pat-antoine",
+      "ownerUserId": "fam-eugene",
+      "type": "CARD",
+      "brand": "Visa",
+      "last4": "4242",
+      "expMonth": 11,
+      "expYear": 2027,
+      "cardholderName": "Eugene Remy",
+      "addedVia": "ONLINE_SELF_SERVICE",
+      "addedByUserId": "fam-eugene",
+      "status": "ACTIVE",
+      "createdAt": "2026-01-17T14:31:23.801Z"
+    },
+    {
+      "id": "pm-marise-paypal",
+      "patientId": "pat-antoine",
+      "ownerUserId": "fam-marise",
+      "type": "PAYPAL",
+      "paypalEmailMasked": "m***@example.ca",
+      "addedVia": "ONLINE_SELF_SERVICE",
+      "addedByUserId": "fam-marise",
+      "status": "ACTIVE",
+      "createdAt": "2026-02-09T14:31:23.801Z"
+    },
+    {
+      "id": "pm-nadege-card",
+      "patientId": "pat-marielle",
+      "ownerUserId": "fam-nadege",
+      "type": "CARD",
+      "brand": "Mastercard",
+      "last4": "5588",
+      "expMonth": 3,
+      "expYear": 2028,
+      "cardholderName": "Nadège Joseph",
+      "addedVia": "ADVISOR_PHONE",
+      "addedByUserId": "advisor-nadine",
+      "status": "ACTIVE",
+      "createdAt": "2026-02-27T14:31:23.801Z"
+    },
+    {
+      "id": "pm-carlos-card",
+      "patientId": "pat-lucien",
+      "ownerUserId": "fam-carlos",
+      "type": "CARD",
+      "brand": "Visa",
+      "last4": "1027",
+      "expMonth": 9,
+      "expYear": 2029,
+      "cardholderName": "Carlos Duval",
+      "addedVia": "ONLINE_SELF_SERVICE",
+      "addedByUserId": "fam-carlos",
+      "status": "ACTIVE",
+      "createdAt": "2026-04-27T13:31:23.801Z"
+    }
+  ],
+  "hospitalAdmissionRequests": [
+    {
+      "id": "0f69e131-bed6-456a-97ca-f00da82ae988",
+      "patientId": "pat-marielle",
+      "requestedByUserId": "nurse-marjorie",
+      "hospitalName": "notre hôpital partenaire de renom",
+      "reason": "Signe d'infection de la plaie post-opératoire — fièvre et rougeur marquée constatées pendant la visite.",
+      "status": "ADMITTED",
+      "createdAt": "2026-06-14T13:31:23.801Z",
+      "updatedAt": "2026-06-15T13:31:23.801Z"
+    }
+  ],
+  "feedbackEntries": [
+    {
+      "id": "eebb3d0d-26d4-4ea5-8286-0d75eab3acf8",
+      "name": "Josette M.",
+      "email": "josette.m@example.com",
+      "planInterest": "PLATINUM",
+      "rating": 5,
+      "comments": "L'idée du partenariat hospitalier me rassure énormément pour ma mère. J'aimerais voir un exemple de notification en temps réel.",
+      "createdAt": "2026-07-21T13:31:23.801Z"
+    },
+    {
+      "id": "def1f9a6-8311-48b8-9699-24ea6d396d15",
+      "name": "Frantz D.",
+      "planInterest": "GOLD",
+      "rating": 4,
+      "comments": "Très clair. Le prix du forfait Or est raisonnable. Peut-être ajouter un mode de paiement en gourdes ?",
+      "createdAt": "2026-07-23T13:31:23.801Z"
+    },
+    {
+      "id": "test-1",
+      "planInterest": "GOLD",
+      "rating": 5,
+      "comments": "test async write",
+      "createdAt": "2026-07-24T13:31:23.811Z"
+    }
+  ],
+  "schemaVersion": 12
+}

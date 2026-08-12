@@ -1,0 +1,196 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  NURSE
+  FAMILY
+  OWNER
+}
+
+enum VisitStatus {
+  SCHEDULED
+  COMPLETED
+  MISSED
+  RESCHEDULED
+}
+
+enum InvoiceStatus {
+  PENDING
+  PAID
+  OVERDUE
+}
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  role         Role
+  name         String
+  locale       String   @default("en")
+  createdAt    DateTime @default(now())
+
+  familyLinks  FamilyLink[]
+  nurseVisits  Visit[]        @relation("NurseVisits")
+  messages     Message[]
+  auditLogs    AuditLog[]
+}
+
+model Patient {
+  id           String   @id @default(uuid())
+  fullName     String
+  dob          DateTime
+  address      String
+  town         String
+  conditions   String   // comma-separated, e.g. "Diabetes, Hypertension"
+  carePlan     String   // JSON string: which checklist fields are active + thresholds
+  emergencyContact String
+  emergencyPhone   String
+  photoUrl     String?
+  monthlyFee   Float    @default(55)
+  currency     String   @default("USD")
+  createdAt    DateTime @default(now())
+  active       Boolean  @default(true)
+
+  familyLinks  FamilyLink[]
+  visits       Visit[]
+  photos       Photo[]
+  reports      Report[]
+  invoices     Invoice[]
+  messages     Message[]
+  medications  MedicationSchedule[]
+}
+
+model FamilyLink {
+  id           String   @id @default(uuid())
+  userId       String
+  patientId    String
+  relationship String
+  canPay       Boolean  @default(true)
+  country      String
+
+  user         User     @relation(fields: [userId], references: [id])
+  patient      Patient  @relation(fields: [patientId], references: [id])
+
+  @@unique([userId, patientId])
+}
+
+model Visit {
+  id             String      @id @default(uuid())
+  patientId      String
+  nurseId        String
+  scheduledAt    DateTime
+  status         VisitStatus @default(SCHEDULED)
+  checkInAt      DateTime?
+  checkOutAt     DateTime?
+  gpsLat         Float?
+  gpsLng         Float?
+  createdAt      DateTime    @default(now())
+
+  patient        Patient     @relation(fields: [patientId], references: [id])
+  nurse          User        @relation("NurseVisits", fields: [nurseId], references: [id])
+  note           VisitNote?
+  photos         Photo[]
+}
+
+model VisitNote {
+  id                    String  @id @default(uuid())
+  visitId               String  @unique
+  bpSystolic            Int?
+  bpDiastolic           Int?
+  glucose               Float?
+  temperature           Float?
+  weight                Float?
+  pulse                 Int?
+  spo2                  Int?
+  woundAssessment       String?
+  medicationsGiven      String? // JSON array of {name, given, dosage}
+  painScale              Int?
+  mobilityNotes          String?
+  moodNotes              String?
+  narrative              String?
+  abnormalFlag           Boolean @default(false)
+  abnormalDetail         String?
+
+  visit                  Visit   @relation(fields: [visitId], references: [id])
+}
+
+model Photo {
+  id         String   @id @default(uuid())
+  visitId    String?
+  patientId  String
+  url        String
+  caption    String?
+  createdAt  DateTime @default(now())
+
+  visit      Visit?   @relation(fields: [visitId], references: [id])
+  patient    Patient  @relation(fields: [patientId], references: [id])
+}
+
+model Report {
+  id            String    @id @default(uuid())
+  patientId     String
+  periodStart   DateTime
+  periodEnd     DateTime
+  narrative     String
+  token         String    @unique
+  tokenExpiresAt DateTime
+  sentAt        DateTime?
+  createdAt     DateTime  @default(now())
+
+  patient       Patient   @relation(fields: [patientId], references: [id])
+}
+
+model Invoice {
+  id           String        @id @default(uuid())
+  patientId    String
+  periodLabel  String
+  baseFee      Float
+  supplyItems  String        // JSON array of {label, amount}
+  total        Float
+  currency     String        @default("USD")
+  status       InvoiceStatus @default(PENDING)
+  dueDate      DateTime
+  paidAt       DateTime?
+  createdAt    DateTime      @default(now())
+
+  patient      Patient       @relation(fields: [patientId], references: [id])
+}
+
+model Message {
+  id         String   @id @default(uuid())
+  patientId  String
+  senderId   String
+  body       String
+  createdAt  DateTime @default(now())
+
+  patient    Patient  @relation(fields: [patientId], references: [id])
+  sender     User     @relation(fields: [senderId], references: [id])
+}
+
+model MedicationSchedule {
+  id          String   @id @default(uuid())
+  patientId   String
+  name        String
+  dosage      String
+  frequency   String
+  refillDate  DateTime?
+
+  patient     Patient  @relation(fields: [patientId], references: [id])
+}
+
+model AuditLog {
+  id         String   @id @default(uuid())
+  userId     String
+  action     String
+  targetType String
+  targetId   String
+  createdAt  DateTime @default(now())
+
+  user       User     @relation(fields: [userId], references: [id])
+}
